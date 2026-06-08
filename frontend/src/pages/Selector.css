@@ -1,0 +1,56 @@
+/* Styling for the Selectors */
+.Selector{
+    background: white;
+    color: white;
+    font-size: 12.5px;
+    width: 250px;
+    height: 250px; 
+    font-family: Arial;
+    box-shadow: 4;
+    border-radius: 2;
+    p: 2;
+    margin-top: 5;
+    margin-left: 50;
+}
+
+/* Styling for the Text box */
+.Selector-Text{
+    width: 100px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+/* Styling for the Buttons (Standard) */
+.Selector-Buttons{
+    color: white;
+    display: flex;
+    font-size: 12.5px;
+    width: 100px;
+    height: 25px; 
+    align-items: center;
+    justify-content: center;
+    background-color: navy;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+/* Styling for the Buttons on the right column */
+.Selector-Buttons-Right{
+    color: white;
+    display: flex;
+    font-size: 12.5px;
+    width: 100px;
+    height: 25px; 
+    align-items: center;
+    justify-content: center;
+    background-color: navy;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    float: right
+}

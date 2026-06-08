@@ -1,0 +1,15 @@
+/*
+ * Outfit Recommender Project
+ * Header CSS source code
+ *
+ * Author: Kyle Hong
+ * Version: 1.0
+ */
+
+  /*
+  * Header text color is made maroon, and the font is in Times New Roman.
+  */
+ .Header {
+    color : maroon;
+    font-family: 'Times-New-Roman'
+}

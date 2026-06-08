@@ -1,0 +1,103 @@
+.page-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #faf7f2;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.title {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 30px;
+  font-family: "Sacramento", cursive;
+  color: #5b4636;
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.content-layout {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.left-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 275px;
+}
+
+.menu-item {
+  padding: 14px 18px;
+  background: #fff;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #3d2f25;
+  font-size: 20px;
+  font-weight: 500;
+  transition: 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu-item:hover {
+  background: #f0e6dd;
+  transform: translateX(4px);
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.welcome-box {
+  width: 320px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.welcome-box h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #3d2f25;
+}
+
+.welcome-box p {
+  font-size: 16px;
+  color: #5b4636;
+  margin-top: 8px;
+}
+
+.preview-image {
+  width: 320px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 900px) {
+  .content-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-menu {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+}

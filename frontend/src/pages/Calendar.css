@@ -1,0 +1,134 @@
+/*
+This section has been generated and written 
+with the help of an LLM, ChatGPT
+Prompt: How to set up a calender grid view?
+*/
+
+.CalendarPage {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px 20px 40px;
+  box-sizing: border-box;
+  background: #faf7f2;
+}
+
+.CalendarTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.CalendarBackRow,
+.CalendarControls,
+.CalendarError,
+.CalendarStatus {
+  max-width: 1200px;
+  margin: 0 auto 12px;
+}
+
+.CalendarControls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.CalendarError {
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.CalendarStatus {
+  color: #1b5e20;
+  font-weight: 600;
+}
+
+/* ---------- Calendar Grid ---------- */
+
+.CalendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.CalendarHeaderCell {
+  background-color: #d9d9d9;
+  font-weight: bold;
+  border-radius: 6px;
+  width: 165px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.CalendarHeaderCell:nth-child(1) {
+  color: #b3261e;
+}
+
+/* ---------- Calendar Cells ---------- */
+
+.CalendarCell {
+  background-color: #ffffff;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 1 / 1;
+}
+
+.CalendarCell--clickable {
+  cursor: pointer;
+  transition: 
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.1s ease;
+}
+
+.CalendarCell--clickable:hover {
+  border-color: #9aa8ff;
+  box-shadow: 0 0 0 2px rgba(26, 35, 126, 0.15);
+  transform: translateY(-2px);
+}
+
+.CalendarCell--selected {
+  border-color: #1a237e;
+  background: #eef1ff;
+  box-shadow: 0 0 0 2px rgba(26, 35, 126, 0.2);
+}
+
+.DayNumber {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.CalendarCell:nth-child(7n + 1) .DayNumber {
+  color: #b3261e;
+}
+
+/* ---------- Entries section ---------- */
+
+.CalendarEntries {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+  max-height: 70px;
+}
+
+.CalendarEntry {
+  background: #f0f3ff;
+  border: 1px solid #d2d9ff;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 0.9rem;
+  color: #1a237e;
+  word-break: break-word;
+}
